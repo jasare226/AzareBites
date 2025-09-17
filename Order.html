@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order | Azare's Bites</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('photo-1751906602589-74cbe72d08b1.avif') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 1rem;
+      text-align: center;
+    }
+
+    header a {
+      margin: 0 1rem;
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    header a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      max-width: 900px;
+      margin: 2rem auto;
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 2rem;
+    }
+
+    table, th, td {
+      border: 1px solid #ffcc00;
+    }
+
+    th, td {
+      padding: 0.8rem;
+      text-align: left;
+    }
+
+    th {
+      background-color: #ffcc00;
+      color: #000;
+    }
+
+    .form-section label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+
+    .form-section input, .form-section select {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.3rem;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .form-section input[type="submit"] {
+      background-color: #ffcc00;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 1.5rem;
+      transition: background 0.3s ease;
+    }
+
+    .form-section input[type="submit"]:hover {
+      background-color: #e6b800;
+    }
+
+    .audio-player {
+      text-align: center;
+      margin-top: 1rem;
+    }
+
+    audio {
+      width: 80%;
+      max-width: 500px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">Home</a>
+    <a href="other.html">Menu</a>
+  </header>
+
+  <div class="audio-player">
+    <audio controls>
+      <source src="03 Cardigan.mp3" type="audio/mp3">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <section>
+    <h2>Food Menu</h2>
+    <table>
+      <tr>
+        <th>Food Type</th>
+        <th>Price</th>
+      </tr>
+      <tr><td>Homemade Chicken Enchiladas</td><td>$15.50</td></tr>
+      <tr><td>Steak and Fries</td><td>$23.00</td></tr>
+      <tr><td>Garlic Butter Steak Bites and Potatoes</td><td>$25.60</td></tr>
+      <tr><td>Double Baked Bacon + Egg Potatoes</td><td>$15.00</td></tr>
+      <tr><td>Triple Ham Cheese Burgers</td><td>$20.99</td></tr>
+      <tr><td>BBQ Delight</td><td>$30.00</td></tr>
+    </table>
+
+    <h2>Drinks</h2>
+    <table>
+      <tr><th>Drink</th><th>Price</th></tr>
+      <tr><td>Fanta</td><td>$10.00</td></tr>
+      <tr><td>Coca Cola</td><td>$10.00</td></tr>
+      <tr><td>Sprite</td><td>$10.00</td></tr>
+      <tr><td>Natural Mango Juice</td><td>$15.00</td></tr>
+      <tr><td>Natural Pineapple Juice</td><td>$15.00</td></tr>
+      <tr><td>Natural Watermelon Juice</td><td>$15.00</td></tr>
+      <tr><td>CocoPine</td><td>$15.00</td></tr>
+      <tr><td>Mango & Passion</td><td>$15.00</td></tr>
+      <tr><td>LemonLime</td><td>$8.00</td></tr>
+      <tr><td>Punchy Peach</td><td>$8.00</td></tr>
+      <tr><td>Malta Guinness</td><td>$12.00</td></tr>
+      <tr><td>Water</td><td>$5.00</td></tr>
+    </table>
+  </section>
+
+  <section class="form-section">
+    <h2>Place Your Order</h2>
+    <form>
+      <label for="food">What food would you like to order?</label>
+      <select id="food" name="food">
+        <option>Homemade Chicken Enchiladas</option>
+        <option>Steak and Fries</option>
+        <option>Garlic Butter Steak Bites and Potatoes</option>
+        <option>Double Baked Bacon + Egg Potatoes</option>
+        <option>Triple Ham Cheese Burgers</option>
+        <option>BBQ Delight</option>
+      </select>
+
+      <label for="foodQty">Food Quantity</label>
+      <input type="number" id="foodQty" name="foodQty" min="1" placeholder="Enter quantity">
+
+      <label for="drink">Which drink would you prefer?</label>
+      <select id="drink" name="drink">
+        <option>Fanta</option>
+        <option>Coca Cola</option>
+        <option>Sprite</option>
+        <option>Natural Mango Juice</option>
+        <option>Natural Pineapple Juice</option>
+        <option>Natural Watermelon Juice</option>
+        <option>CocoPine</option>
+        <option>Mango & Passion</option>
+        <option>LemonLime</option>
+        <option>Punchy Peach</option>
+        <option>Malta Guinness</option>
+        <option>Water</option>
+      </select>
+
+      <label for="drinkQty">Drink Quantity</label>
+      <input type="number" id="drinkQty" name="drinkQty" min="1" placeholder="Enter quantity">
+
+      <label for="date">Preferred Delivery Date</label>
+      <input type="date" id="date" name="date">
+
+      <input type="submit" value="Submit Order">
+    </form>
+  </section>
+</body>
+</html>

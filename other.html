@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu Preview | Azare's Bites</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('photo-1751906602589-74cbe72d08b1.avif') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 1rem;
+      text-align: center;
+    }
+
+    header a {
+      margin: 0 1rem;
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    header a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      max-width: 1000px;
+      margin: 2rem auto;
+      border-radius: 10px;
+    }
+
+    section h3 {
+      font-size: 1.8rem;
+      color: #ffcc00;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 2rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .gallery-item {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .gallery-item a {
+      display: inline-block;
+      margin-top: 0.8rem;
+      padding: 0.5rem 1rem;
+      background-color: #ffcc00;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    .gallery-item a:hover {
+      background-color: #e6b800;
+    }
+
+    .audio-player {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    audio {
+      width: 80%;
+      max-width: 500px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html">Home</a>
+    <a href="Order.html">Order</a>
+  </header>
+
+  <section>
+    <h3>Some of the dishes we proudly serve:</h3>
+    <ul>
+      <li>Garlic Butter Steak Bites and Potatoes</li>
+      <li>Homemade Chicken Enchiladas – Peanut Butter Runner</li>
+      <li>Steak and Fries</li>
+      <li>Double Baked Bacon + Egg Potatoes</li>
+    </ul>
+    <p>...and so much more!</p>
+
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="The Best Homemade Chicken Enchiladas - Peanut Butter Runner.jpeg" alt="Homemade Chicken Enchiladas">
+        <a href="Order.html">Order Now</a>
+      </div>
+      <div class="gallery-item">
+        <img src="Double Baked Bacon + Egg Potatoes _.png" alt="Double Baked Bacon + Egg Potatoes">
+        <a href="Order.html">Order Now</a>
+      </div>
+      <div class="gallery-item">
+        <img src="download.jpeg" alt="Triple Ham Cheese Burgers">
+        <a href="Order.html">Order Now</a>
+      </div>
+      <div class="gallery-item">
+        <img src="Best Supermarket Products for a Country Breakfast.png" alt="Country Breakfast">
+        <a href="Order.html">Order Now</a>
+      </div>
+      <div class="gallery-item">
+        <img src="Garlic Butter Steak Bites and Potatoes.jpeg" alt="Garlic Butter Steak Bites and Potatoes">
+        <a href="Order.html">Order Now</a>
+      </div>
+      <div class="gallery-item">
+        <img src="download (2).jpeg" alt="BBQ Plate">
+        <a href="Order.html">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="audio-player">
+    <audio controls>
+      <source src="077. Tiësto - The Business.mp3" type="audio/mp3">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+</body>
+</html>
